@@ -15,8 +15,7 @@ Hardware	| Description
 |TAP or Switch	| TAP or Switch that supports spanning Dualcomm-DCGS-1000Base-T	
 | Server	| Server will run SELKS – See below for minimum requirements	
 | Dual NIC Card	Server should be equipped with two ports. One for management and another for sniffing. NICs available here	
-Management Switch	| Network switch to separate your management network.	
-| ISP Provided Router	| This is the DSL/Cable modem provided by your internet provider	
+Management Switch	| Network switch to separate your management network.		
 
 ## A few caveats
 
