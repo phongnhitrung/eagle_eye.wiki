@@ -13,13 +13,14 @@ Gain network visibility into an enterprise, small office, or home network.
 
 The topology below may be more relevant toward a small office, but we’ll use segments to emulate a home network. Many home networks may not have a switch or firewall connected (not a bad idea to get one though!)
 
-### Distributed model
+### Components
 
-![Distributed model](https://github.com/phongnhitrung/eagle_eye/blob/master/docs/images/distributed.png)
-
-### Standalone model
-
-![Standalone model](https://github.com/phongnhitrung/eagle_eye/blob/master/docs/images/standalone.png)
+| Model     | Component	    | Description | Configure	
+| --------- | ------------- | ------------------------ 
+| Distributed          | EAGLE_EYE sensor | Capture packets, DPI, forwards alerts, metadata to the master server	| 4 CPU cores, 4G RAM
+|           | EAGLE_EYE master	| Analyze alerts, metadat from sensors | 4-8 CPU cores, 8-16GB RAM
+|           | Storage Node      | parse and index events, and provide the ability to scale horizontally as overall data intake increases | 4 CPU cores, 4G RAM, and 100GB to 1TB of disk space
+| Standalone          | EAGLE_EYE standalone	| 4-8 CPU cores, 8-16GB RAM, and 100GB to 1TB of disk space
 
 ### Integrate to your network
 
@@ -35,7 +36,7 @@ The topology below may be more relevant toward a small office, but we’ll use s
 | Standalone          | EAGLE_EYE standalone	| 4-8 CPU cores, 8-16GB RAM, and 100GB to 1TB of disk space
 				
 
-## Software requirement
+## Software installation
 
 Download the EAGLE_EYE ISO. This will be installed on the servers EAGLE_EYE sensor, EAGLE_EYE master, Storage Node or EAGLE_EYE standalone.
 
