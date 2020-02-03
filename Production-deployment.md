@@ -6,7 +6,24 @@ Based on feedback requesting step-by-step implementation, this wiki can be used 
 
 # Getting Started
 ## Our Goal
+
 Gain network visibility into an enterprise, small office, or home network.
+
+## Topology
+
+The topology below may be more relevant toward a small office, but we’ll use segments to emulate a home network. Many home networks may not have a switch or firewall connected (not a bad idea to get one though!)
+
+### Distributed model
+
+![Distributed model](https://github.com/phongnhitrung/eagle_eye/blob/master/docs/images/distributed.png)
+
+### Standalone model
+
+![Standalone model](https://github.com/phongnhitrung/eagle_eye/blob/master/docs/images/standalone.png)
+
+### Integrate to your network
+
+![Integrate EAGLE_EYE to your network](https://github.com/phongnhitrung/eagle_eye/blob/master/docs/images/sensor_topology_labeled_full_shadow.png)
 
 ## Hardware requirement
 
@@ -20,9 +37,5 @@ Gain network visibility into an enterprise, small office, or home network.
 
 ## Software requirement
 
-Download the EAGLE_EYE ISO. This will be installed on the server.
-
-## Topology
-
-The topology below may be more relevant toward a small office, but we’ll use segments to emulate a home network. Many home networks may not have a switch or firewall connected (not a bad idea to get one though!)
+Download the EAGLE_EYE ISO. This will be installed on the servers EAGLE_EYE sensor, EAGLE_EYE master, Storage Node or EAGLE_EYE standalone.
 
