@@ -16,7 +16,7 @@ The topology below may be more relevant toward a small office, but we’ll use s
 ### Components
 
 | Model     | Component	    | Description | Configure	
-| --------- | ------------- | ------------------------ 
+| --------- | ------------- | ----------- | ---------- 
 | Distributed          | EAGLE_EYE sensor | Capture packets, DPI, forwards alerts, metadata to the master server	| 4 CPU cores, 4G RAM
 |           | EAGLE_EYE master	| Analyze alerts, metadat from sensors | 4-8 CPU cores, 8-16GB RAM
 |           | Storage Node      | parse and index events, and provide the ability to scale horizontally as overall data intake increases | 4 CPU cores, 4G RAM, and 100GB to 1TB of disk space
