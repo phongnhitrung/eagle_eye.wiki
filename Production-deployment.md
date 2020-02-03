@@ -10,23 +10,17 @@ Gain network visibility into an enterprise, small office, or home network.
 
 ## Hardware requirement
 
-Hardware	| Description	
-| ------------- | ------------------------ 
-|TAP or Switch	| TAP or Switch that supports spanning Dualcomm-DCGS-1000Base-T	
-| Server	| Server will run SELKS – See below for minimum requirements:	
-|               | Dual NIC Card: One for management and another for sniffing
-			
-
-## A few caveats
-
-All products with links are personal preference. I’m sharing the setup of my network, but feel free to use replacements.
-There are many ways to monitor network traffic. Network TAPs are the cleanest way to do it. The recommended TAP above serves as a gigabit switch and can be powered by a USB. Choose a TAP that suits you. In many cases, 100Mbps is okay, but may suffer from packet loss if the network operates at greater speeds.
-It is possible to listen on the same interface that your management port is on (the port with an IP address), but it is best to have a dedicated interface.
-Per SELKS Github the minimal configuration for production usage is 2 cores and 4 Gb of memory. As Suricata and Elastisearch are multithreaded, the more cores you have the better it is. Memory is used by ElasticSearch for indexing network traffic. High traffic networks will require more memory. I have 32GB on my sensor, of which 12-19GB is consistently in use. See Running SELKS in production page for more info.
+| Model     | Hardware	    | Description	
+| --------- | ------------- | ------------------------ 
+| Distributed          | EAGLE_EYE sensor	| 
+|           | EAGLE_EYE master	| 
+|           | Storage Node      | 
+| Standalone          | EAGLE_EYE standalone	| 
+				
 
 ## Software requirement
 
-Download the SELKS ISO. This will be installed on the server.
+Download the EAGLE_EYE ISO. This will be installed on the server.
 
 ## Topology
 
