@@ -2,7 +2,7 @@
 
 This wiki is about recommendations for Intrusion Detection System (IDS) setup and tips for efficient data collection, sensor placement, identification of critical infrastructure along with network and metric visualization.
 
-Based on feedback requesting step-by-step implementation, this wiki can be considered as a supplement to the gold paper to implement continuous monitoring in your home. This post will also include specific hardware recommendations and direct links for software download.
+Based on feedback requesting step-by-step implementation, this wiki can be used as a supplement to the gold paper to implement continuous monitoring in your home. This post will also include specific hardware recommendations and direct links for software download.
 
 # Getting Started
 ## Our Goal
