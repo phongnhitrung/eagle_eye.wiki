@@ -29,10 +29,10 @@ The topology below may be more relevant toward a small office, but we’ll use s
 
 | Model     | Hardware	    | Description	
 | --------- | ------------- | ------------------------ 
-| Distributed          | EAGLE_EYE sensor	| 
-|           | EAGLE_EYE master	| 
-|           | Storage Node      | 
-| Standalone          | EAGLE_EYE standalone	| 
+| Distributed          | EAGLE_EYE sensor	| 4 CPU cores, 4G RAM
+|           | EAGLE_EYE master	| 4-8 CPU cores, 8-16GB RAM
+|           | Storage Node      | 4 CPU cores, 4G RAM, and 100GB to 1TB of disk space
+| Standalone          | EAGLE_EYE standalone	| 4-8 CPU cores, 8-16GB RAM, and 100GB to 1TB of disk space
 				
 
 ## Software requirement
